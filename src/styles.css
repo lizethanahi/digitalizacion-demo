@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Estilos globales adicionales */
+:root { --bg: #ffffff; --muted: #6b7280; }
+html, body, #root { height: 100%; }
+body { background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%); }
