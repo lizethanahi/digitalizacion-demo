@@ -13,4 +13,4 @@ Incluye módulos como:
 
 > 💡 Este proyecto se realizó como parte de mis actividades en el área de sistemas, mostrando mis conocimientos en desarrollo frontend, integración y diseño de interfaces.
 > 💡 Este proyecto no contiene todo lo que se realizó solo tiene unas partes del proyecto general.
-> 💡 Este proyecto se realizó para una sertificación ISO 27001.
+> 💡 Este proyecto se realizó para una certificación ISO 27001.
